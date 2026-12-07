@@ -20,9 +20,6 @@
 
 ![QR Code Expo Go](docs/img/qrcode-expo-go.png)
 
-<BR/>
-<i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
-
 ## Descrição do Projeto
 
 Aplicação mobile desenvolvida em **React Native com Expo (TypeScript)** implementando o jogo **Velha Arena** (Jogo da Velha 3x3) com persistência remota de usuários, pontuações, ranking e partidas em tempo real no **Firebase (Authentication + Cloud Firestore)**.
