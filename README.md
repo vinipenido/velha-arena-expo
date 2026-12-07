@@ -2,7 +2,7 @@
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: [NOME DA DISCIPLINA]`
+`Disciplina: [Engenharia de Aplicações Móveis]`
 
 `2026 - Semestre 2`
 
@@ -12,7 +12,7 @@
 
 ## Professor
 
-- [PREENCHER NOME DO(A) PROFESSOR(A)]
+- [Will Ricardo dos Santos Machado]
 
 ### QR Code do Expo Go
 
