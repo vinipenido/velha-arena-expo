@@ -16,9 +16,7 @@
 
 ### QR Code do Expo Go
 
-> Substitua a imagem abaixo (`docs/img/qrcode-expo-go.png`) pelo QR Code gerado após executar `npx expo start --tunnel` (ou publicar via `eas update`) com suas credenciais do Firebase configuradas.
-
-![QR Code Expo Go](docs/img/qrcode-expo-go.png)
+![QR Code Expo Go](docs/img/qrcode-expo.svg)
 
 ## Descrição do Projeto
 
